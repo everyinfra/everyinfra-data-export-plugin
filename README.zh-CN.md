@@ -69,4 +69,4 @@ python3 scripts/validate.py
 
 上述命令只做本地包结构、文档链接、元数据与示例校验，不产生付费调用。更具体的能力限制、错误处理和结果标准见[英文说明](README.md)与[工作流程](docs/workflow.md)。
 
-GitHub 源码公开不等于已在官方插件市场上架，也不代表 API 端到端测试已通过。维护者为 [EveryInfra](https://everyinfra.com)，许可证为 [Apache-2.0](LICENSE)。
+GitHub 源码公开不等于已在官方插件市场上架，也不代表 API 端到端测试已通过。维护者为 [EveryInfra](https://everyinfra.com?utm_source=github&utm_medium=readme&utm_campaign=everyinfra-data-export-plugin&utm_content=sec4)，许可证为 [Apache-2.0](LICENSE)。
